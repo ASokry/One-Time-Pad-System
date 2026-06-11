@@ -17,18 +17,18 @@ Example text files (`plaintext1`, `plaintext2`, and `plaintext3`) are provided f
 
 ## Instructions
 1. Open this directory in the shell.
-2. Compile all programs by running: **`./compileall.sh`**
-3. Run `enc_server` as a background server on a port number: **`./enc_server PORT_NUMBER_1 &`**
-4. Run `dec_server` as a background server on a different port number: **`./dec_server PORT_NUMBER_2 &`**
-5. Generate a key via `keygen`; specify a length and save to a file: **`./keygen 1024 > keyfile`**
-6. Encrypt plaintext via the `enc_server` port and save to a file: **`./enc_client plaintext1 keyfile PORT_NUMBER_1 > ciphertext1`**
-7. Decrypt ciphertext via the `dec_server` port: **`./dec_client ciphertext1 keyfile PORT_NUMBER_2`**
+2. Compile all programs by running: `./compileall.sh`
+3. Run `enc_server` as a background server on a port number: `./enc_server PORT_NUMBER_1 &`
+4. Run `dec_server` as a background server on a different port number: `./dec_server PORT_NUMBER_2 &`
+5. Generate a key via `keygen`; specify a length and save to a file: `./keygen 1024 > keyfile`
+6. Encrypt plaintext via the `enc_server` port and save to a file: `./enc_client plaintext1 keyfile PORT_NUMBER_1 > ciphertext1`
+7. Decrypt ciphertext via the `dec_server` port: `./dec_client ciphertext1 keyfile PORT_NUMBER_2`
 8. The decrypted text will be outputted to the shell.
 
 ## Example Command Steps
-1. **`./compileall.sh`**
-2. **`./enc_server 50001 &`**
-3. **`./dec_server 50002 &`**
-4. **`./keygen 1024 > keyfile`**
-5. **`./enc_client plaintext1 keyfile 50001 > ciphertext1`**
-6. **`./dec_client ciphertext1 keyfile 50002`**
+1. `./compileall.sh`
+2. `./enc_server 50001 &`
+3. `./dec_server 50002 &`
+4. `./keygen 1024 > keyfile`
+5. `./enc_client plaintext1 keyfile 50001 > ciphertext1`
+6. `./dec_client ciphertext1 keyfile 50002`
