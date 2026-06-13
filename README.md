@@ -1,7 +1,7 @@
 # One-Time Pad System
 
 ## Description
-This network-based cryptography system consists of five programs, where clients request background servers to securely encrypt or decrypt text files over local network sockets using a customized One-Time Pad (OTP) methodology. The OTP technique uses a randomly generated key—a string composed only of uppercase letters and spaces—to encrypt and decrypt the text files.
+This network-based cryptography system consists of five programs, where clients request background servers to securely encrypt or decrypt text files over local network sockets using a customized One-Time Pad (OTP) methodology. The OTP technique uses a key, a randomly generated string composed only of uppercase letters and spaces, to encrypt and decrypt the text files.
 
 Example text files (`plaintext1`, `plaintext2`, and `plaintext3`) are provided for use with this system. Note: `plaintext3` contains invalid characters to test error handling and will not be encrypted.
 
